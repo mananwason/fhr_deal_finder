@@ -2,7 +2,7 @@
 
 import datetime
 import click
-from . import fhrlib as fhr
+from fhr_deal_finder import fhrlib as fhr
 
 class BeginDate(click.ParamType):
     name = "BeginDate"
