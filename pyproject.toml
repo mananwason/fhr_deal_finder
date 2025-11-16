@@ -4,6 +4,7 @@ version = "0.1.0"
 description = ""
 authors = ["Tristan <tkw6eh@virginia.edu>"]
 readme = "README.md"
+packages = [{include = "fhr_deal_finder"}]
 
 [tool.poetry.dependencies]
 python = "^3.10"
